@@ -1,0 +1,20 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+[ext_resource type="Script" path="res://godot/gameplay/plant_species.gd" id="1"]
+[resource]
+script = ExtResource("1")
+species_id = "mossbell"
+display_name = "Mossbell"
+rarity = "Common"
+seed_price = 24
+rescue_price = 17
+base_price = 65
+unlock_reputation = 6
+water_min = 45
+water_max = 80
+light_profile = "Shade"
+healthy_days_to_mature = 3
+sprite_paths = {
+"seedling": "res://sketch_v3/plants/Mossbell/Mossbell_Seedling.png",
+"growing": "res://sketch_v3/plants/Mossbell/Mossbell_Growing.png",
+"mature": "res://sketch_v3/plants/Mossbell/Mossbell_Mature.png"
+}

@@ -1,0 +1,22 @@
+{
+  "frames": [
+    "animations/growth_burst/growth_burst_00.png",
+    "animations/growth_burst/growth_burst_01.png",
+    "animations/growth_burst/growth_burst_02.png",
+    "animations/growth_burst/growth_burst_03.png",
+    "animations/growth_burst/growth_burst_04.png",
+    "animations/growth_burst/growth_burst_05.png",
+    "animations/growth_burst/growth_burst_06.png",
+    "animations/growth_burst/growth_burst_07.png",
+    "animations/growth_burst/growth_burst_08.png",
+    "animations/growth_burst/growth_burst_09.png",
+    "animations/growth_burst/growth_burst_10.png",
+    "animations/growth_burst/growth_burst_11.png"
+  ],
+  "fps": 16,
+  "loop": false,
+  "pivot_px": [
+    128,
+    128
+  ]
+}

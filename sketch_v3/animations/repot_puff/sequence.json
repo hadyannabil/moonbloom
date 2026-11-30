@@ -1,0 +1,22 @@
+{
+  "frames": [
+    "animations/repot_puff/repot_puff_00.png",
+    "animations/repot_puff/repot_puff_01.png",
+    "animations/repot_puff/repot_puff_02.png",
+    "animations/repot_puff/repot_puff_03.png",
+    "animations/repot_puff/repot_puff_04.png",
+    "animations/repot_puff/repot_puff_05.png",
+    "animations/repot_puff/repot_puff_06.png",
+    "animations/repot_puff/repot_puff_07.png",
+    "animations/repot_puff/repot_puff_08.png",
+    "animations/repot_puff/repot_puff_09.png",
+    "animations/repot_puff/repot_puff_10.png",
+    "animations/repot_puff/repot_puff_11.png"
+  ],
+  "fps": 16,
+  "loop": false,
+  "pivot_px": [
+    128,
+    128
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "frames": [
+    "animations/prune_success/prune_success_00.png",
+    "animations/prune_success/prune_success_01.png",
+    "animations/prune_success/prune_success_02.png",
+    "animations/prune_success/prune_success_03.png",
+    "animations/prune_success/prune_success_04.png",
+    "animations/prune_success/prune_success_05.png",
+    "animations/prune_success/prune_success_06.png",
+    "animations/prune_success/prune_success_07.png",
+    "animations/prune_success/prune_success_08.png",
+    "animations/prune_success/prune_success_09.png",
+    "animations/prune_success/prune_success_10.png",
+    "animations/prune_success/prune_success_11.png"
+  ],
+  "fps": 16,
+  "loop": false,
+  "pivot_px": [
+    128,
+    128
+  ]
+}

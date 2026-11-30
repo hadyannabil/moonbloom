@@ -1,0 +1,81 @@
+name: Moonbloom CI
+
+on:
+  push:
+    branches:
+      - main
+      - "test/**"
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: Godot Automated Testing
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+
+    env:
+      GODOT_VERSION: "4.6.3"
+      LIBGL_ALWAYS_SOFTWARE: "1"
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install rendering dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y xvfb xauth libgl1-mesa-dri
+
+      - name: Install Godot
+        run: |
+          VERSION="${GODOT_VERSION}-stable"
+          FILE="Godot_v${VERSION}_linux.x86_64"
+
+          curl --fail --location --retry 3 \
+            "https://github.com/godotengine/godot-builds/releases/download/${VERSION}/${FILE}.zip" \
+            -o godot.zip
+
+          unzip -q godot.zip
+          sudo install -m 755 "$FILE" /usr/local/bin/godot
+          rm godot.zip "$FILE"
+
+          godot --version
+
+      - name: Import Godot project
+        run: |
+          mkdir -p "$RUNNER_TEMP/moonbloom-qa"
+
+          timeout 180s godot --headless --path . --editor --import \
+            2>&1 | tee "$RUNNER_TEMP/moonbloom-qa/import.log"
+
+          if grep -E 'SCRIPT ERROR:|ERROR:' \
+            "$RUNNER_TEMP/moonbloom-qa/import.log"; then
+            exit 1
+          fi
+
+      - name: Verify game startup
+        run: |
+          export XDG_DATA_HOME="$RUNNER_TEMP/game-data"
+
+          LOG="$RUNNER_TEMP/moonbloom-qa/startup.log"
+
+          timeout 120s xvfb-run -a godot --path . \
+            --audio-driver Dummy --quit-after 120 2>&1 | tee "$LOG"
+
+          if grep -E 'SCRIPT ERROR:|ERROR:' "$LOG"; then
+            exit 1
+          fi
+
+      - name: Upload test results and screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: moonbloom-test-results
+          path: ${{ runner.temp }}/moonbloom-qa/
+          retention-days: 14

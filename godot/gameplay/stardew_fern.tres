@@ -1,0 +1,20 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+[ext_resource type="Script" path="res://godot/gameplay/plant_species.gd" id="1"]
+[resource]
+script = ExtResource("1")
+species_id = "stardew_fern"
+display_name = "Stardew Fern"
+rarity = "Magical"
+seed_price = 55
+rescue_price = 38
+base_price = 145
+unlock_reputation = 30
+water_min = 40
+water_max = 70
+light_profile = "Indirect"
+healthy_days_to_mature = 5
+sprite_paths = {
+"seedling": "res://sketch_v3/plants/Stardew_Fern/Stardew_Fern_Seedling.png",
+"growing": "res://sketch_v3/plants/Stardew_Fern/Stardew_Fern_Growing.png",
+"mature": "res://sketch_v3/plants/Stardew_Fern/Stardew_Fern_Mature.png"
+}

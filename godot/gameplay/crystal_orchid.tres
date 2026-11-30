@@ -1,0 +1,20 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+[ext_resource type="Script" path="res://godot/gameplay/plant_species.gd" id="1"]
+[resource]
+script = ExtResource("1")
+species_id = "crystal_orchid"
+display_name = "Crystal Orchid"
+rarity = "Rare Magical"
+seed_price = 85
+rescue_price = 60
+base_price = 230
+unlock_reputation = 45
+water_min = 35
+water_max = 65
+light_profile = "Indirect"
+healthy_days_to_mature = 6
+sprite_paths = {
+"seedling": "res://sketch_v3/plants/Crystal_Orchid/Crystal_Orchid_Seedling.png",
+"growing": "res://sketch_v3/plants/Crystal_Orchid/Crystal_Orchid_Growing.png",
+"mature": "res://sketch_v3/plants/Crystal_Orchid/Crystal_Orchid_Mature.png"
+}

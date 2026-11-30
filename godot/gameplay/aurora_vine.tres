@@ -1,0 +1,20 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+[ext_resource type="Script" path="res://godot/gameplay/plant_species.gd" id="1"]
+[resource]
+script = ExtResource("1")
+species_id = "aurora_vine"
+display_name = "Aurora Vine"
+rarity = "Rare Magical"
+seed_price = 110
+rescue_price = 80
+base_price = 290
+unlock_reputation = 60
+water_min = 40
+water_max = 75
+light_profile = "Sunny"
+healthy_days_to_mature = 7
+sprite_paths = {
+"seedling": "res://sketch_v3/plants/Aurora_Vine/Aurora_Vine_Seedling.png",
+"growing": "res://sketch_v3/plants/Aurora_Vine/Aurora_Vine_Growing.png",
+"mature": "res://sketch_v3/plants/Aurora_Vine/Aurora_Vine_Mature.png"
+}

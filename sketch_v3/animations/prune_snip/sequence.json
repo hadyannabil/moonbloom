@@ -1,0 +1,22 @@
+{
+  "frames": [
+    "animations/prune_snip/prune_snip_00.png",
+    "animations/prune_snip/prune_snip_01.png",
+    "animations/prune_snip/prune_snip_02.png",
+    "animations/prune_snip/prune_snip_03.png",
+    "animations/prune_snip/prune_snip_04.png",
+    "animations/prune_snip/prune_snip_05.png",
+    "animations/prune_snip/prune_snip_06.png",
+    "animations/prune_snip/prune_snip_07.png",
+    "animations/prune_snip/prune_snip_08.png",
+    "animations/prune_snip/prune_snip_09.png",
+    "animations/prune_snip/prune_snip_10.png",
+    "animations/prune_snip/prune_snip_11.png"
+  ],
+  "fps": 16,
+  "loop": false,
+  "pivot_px": [
+    192,
+    192
+  ]
+}

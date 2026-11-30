@@ -1,0 +1,15 @@
+{
+  "starting_day": 1,
+  "starting_coins": 100,
+  "slots": [
+    {"position": [350, 475], "light": "Shade"},
+    {"position": [500, 475], "light": "Indirect"},
+    {"position": [650, 475], "light": "Shade"},
+    {"position": [800, 475], "light": "Sunny"}
+  ],
+  "plants": [
+    {"id": "moonflower_01", "slot": 0, "health": 80, "water": 40, "growth": 10},
+    {"id": "moonflower_02", "slot": 1, "health": 65, "water": 50, "growth": 60},
+    {"id": "moonflower_03", "slot": 2, "health": 92, "water": 64, "growth": 100}
+  ]
+}

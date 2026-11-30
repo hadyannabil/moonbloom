@@ -1,0 +1,46 @@
+{
+  "starting_day": 1,
+  "starting_coins": 100,
+  "slots": [
+    {
+      "position": [
+        350,
+        475
+      ],
+      "light": "Shade"
+    },
+    {
+      "position": [
+        500,
+        475
+      ],
+      "light": "Indirect"
+    },
+    {
+      "position": [
+        650,
+        475
+      ],
+      "light": "Shade"
+    },
+    {
+      "position": [
+        800,
+        475
+      ],
+      "light": "Sunny"
+    }
+  ],
+  "plants": [
+    {
+      "id": "tutorial_fern",
+      "species_id": "dewdrop_fern",
+      "source": "seed",
+      "slot": 0,
+      "health": 90,
+      "water": 70,
+      "growth": 0
+    }
+  ],
+  "starting_reputation": 0
+}

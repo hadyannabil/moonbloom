@@ -1,0 +1,120 @@
+# Godot cache
+.godot/
+.import/
+export_credentials.cfg
+
+# Build outputs
+*.exe
+*.pck
+*.zip
+build/
+builds/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.log
+
+# Internal development documentation
+docs/references/
+docs/v0.4.*/
+docs/ASSET_PROTOTYPE_V02_REFERENCE.md
+README_GP03.md
+asset_plan.md
+production_notes.md
+CHANGELOG.md
+
+# Legacy asset production files
+/source/
+/tools/export_sprites_gp02.py
+
+# Unused greenhouse revisions
+/sketch_v3/environment/rev050/room_day.png*
+/sketch_v3/environment/rev050/room_night.png*
+/sketch_v3/environment/rev050/arcane_lower.png*
+
+# Legacy visual system
+/assets/
+/godot/materials/
+/godot/asset_showcase.*
+/godot/plant_visual.*
+/godot/layout.json
+/godot/gameplay/greenhouse_controller.gd*
+/godot/gameplay/equipment_panel.gd*
+/godot/gameplay/shop_panel.gd*
+/godot/gameplay/phase_ambience.gd*
+/godot/gameplay/pruning_effect.gd*
+/godot/gameplay/watering_effect.gd*
+
+# Legacy greenhouse backgrounds
+/sketch_v3/environment/Greenhouse_*.png*
+
+# Unused prototype assets and components
+/sketch_v3/animations/prune/Scissor_Lower.png
+/sketch_v3/animations/prune/Scissor_Lower.png.import
+/sketch_v3/animations/prune/Scissor_Upper.png
+/sketch_v3/animations/prune/Scissor_Upper.png.import
+/sketch_v3/effects/Dust.png
+/sketch_v3/effects/Dust.png.import
+/sketch_v3/effects/Glow_Aurora.png
+/sketch_v3/effects/Glow_Aurora.png.import
+/sketch_v3/effects/Glow_Lantern.png
+/sketch_v3/effects/Glow_Lantern.png.import
+/sketch_v3/effects/Sparkle.png
+/sketch_v3/effects/Sparkle.png.import
+/sketch_v3/effects/Water_Drop.png
+/sketch_v3/effects/Water_Drop.png.import
+/sketch_v3/environment/Rear_Table_Tall.png
+/sketch_v3/environment/Rear_Table_Tall.png.import
+/sketch_v3/environment/Crystal_Cluster.png
+/sketch_v3/environment/Crystal_Cluster.png.import
+/sketch_v3/environment/Hanging_Vine.png
+/sketch_v3/environment/Hanging_Vine.png.import
+/sketch_v3/environment/Herbal_Book.png
+/sketch_v3/environment/Herbal_Book.png.import
+/sketch_v3/environment/Herbal_Bookshelf.png
+/sketch_v3/environment/Herbal_Bookshelf.png.import
+/sketch_v3/environment/Lantern.png
+/sketch_v3/environment/Lantern.png.import
+/sketch_v3/environment/Planting_Table.png
+/sketch_v3/environment/Planting_Table.png.import
+/sketch_v3/environment/Potion_Bottle.png
+/sketch_v3/environment/Potion_Bottle.png.import
+/sketch_v3/environment/Small_Shelf.png
+/sketch_v3/environment/Small_Shelf.png.import
+/sketch_v3/ui/controls/Bar_Track.png
+/sketch_v3/ui/controls/Bar_Track.png.import
+/sketch_v3/ui/controls/Growth_Fill.png
+/sketch_v3/ui/controls/Growth_Fill.png.import
+/sketch_v3/ui/controls/Health_Fill.png
+/sketch_v3/ui/controls/Health_Fill.png.import
+/sketch_v3/ui/controls/Water_Fill.png
+/sketch_v3/ui/controls/Water_Fill.png.import
+/sketch_v3/ui/icons/Growth_Growing.png
+/sketch_v3/ui/icons/Growth_Growing.png.import
+/sketch_v3/ui/icons/Growth_Mature.png
+/sketch_v3/ui/icons/Growth_Mature.png.import
+/sketch_v3/ui/icons/Growth_Seedling.png
+/sketch_v3/ui/icons/Growth_Seedling.png.import
+/sketch_v3/ui/icons/Icon_Growth.png
+/sketch_v3/ui/icons/Icon_Growth.png.import
+/sketch_v3/ui/icons/Icon_Journal.png
+/sketch_v3/ui/icons/Icon_Journal.png.import
+/sketch_v3/ui/icons/Icon_Orders.png
+/sketch_v3/ui/icons/Icon_Orders.png.import
+/sketch_v3/ui/Moonbloom_Cloud_Logo.png
+/sketch_v3/ui/Moonbloom_Cloud_Logo.png.import
+/sketch_v3/ui/Moonbloom_Logo.png
+/sketch_v3/ui/Moonbloom_Logo.png.import
+/sketch_v3/pots/icons/
+/sketch_v3/ui/components/
+/godot/sketch/environment.json
+
+# Internal development files
+/tests/
+/manifests/
+/tools/

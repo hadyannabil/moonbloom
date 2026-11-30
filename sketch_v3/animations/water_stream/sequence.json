@@ -1,0 +1,22 @@
+{
+  "frames": [
+    "animations/water_stream/water_stream_00.png",
+    "animations/water_stream/water_stream_01.png",
+    "animations/water_stream/water_stream_02.png",
+    "animations/water_stream/water_stream_03.png",
+    "animations/water_stream/water_stream_04.png",
+    "animations/water_stream/water_stream_05.png",
+    "animations/water_stream/water_stream_06.png",
+    "animations/water_stream/water_stream_07.png",
+    "animations/water_stream/water_stream_08.png",
+    "animations/water_stream/water_stream_09.png",
+    "animations/water_stream/water_stream_10.png",
+    "animations/water_stream/water_stream_11.png"
+  ],
+  "fps": 16,
+  "loop": true,
+  "pivot_px": [
+    128,
+    128
+  ]
+}

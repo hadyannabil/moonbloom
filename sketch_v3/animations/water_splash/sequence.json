@@ -1,0 +1,22 @@
+{
+  "frames": [
+    "animations/water_splash/water_splash_00.png",
+    "animations/water_splash/water_splash_01.png",
+    "animations/water_splash/water_splash_02.png",
+    "animations/water_splash/water_splash_03.png",
+    "animations/water_splash/water_splash_04.png",
+    "animations/water_splash/water_splash_05.png",
+    "animations/water_splash/water_splash_06.png",
+    "animations/water_splash/water_splash_07.png",
+    "animations/water_splash/water_splash_08.png",
+    "animations/water_splash/water_splash_09.png",
+    "animations/water_splash/water_splash_10.png",
+    "animations/water_splash/water_splash_11.png"
+  ],
+  "fps": 16,
+  "loop": false,
+  "pivot_px": [
+    128,
+    128
+  ]
+}

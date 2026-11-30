@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://godot/gameplay/plant_species.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+species_id = "sunbud"
+display_name = "Sunbud"
+rarity = "Common"
+seed_price = 18
+rescue_price = 12
+base_price = 48
+healthy_days_to_mature = 3
+water_min = 25
+water_max = 60
+unlock_reputation = 0
+light_profile = "Sunny"
+sprite_paths = {
+"seedling": "res://sketch_v3/plants/Sunbud/Sunbud_Seedling.png",
+"growing": "res://sketch_v3/plants/Sunbud/Sunbud_Growing.png",
+"mature": "res://sketch_v3/plants/Sunbud/Sunbud_Mature.png"
+}
