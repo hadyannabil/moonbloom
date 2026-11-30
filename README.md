@@ -7,7 +7,7 @@
 
 *A cozy 2D magical greenhouse simulation game.*
 
-![Godot](https://img.shields.io/badge/Godot-4.6.3-478CBF?logo=godotengine&logoColor=white)
+![Godot](https://img.shields.io/badge/Godot-4.7.2-478CBF?logo=godotengine&logoColor=white)
 ![GDScript](https://img.shields.io/badge/Language-GDScript-478CBF)
 ![Platform](https://img.shields.io/badge/Platform-Windows-blue)
 ![Status](https://img.shields.io/badge/Status-In_Development-green)
@@ -53,7 +53,7 @@ Players can care for their plants, purchase supplies, and expand their greenhous
 
 | Technology | Purpose |
 | --- | --- |
-| Godot Engine 4.6.3 | Game development |
+| Godot Engine 4.7.2 | Game development |
 | GDScript | Gameplay logic and interaction |
 | OpenGL Compatibility | Rendering |
 | 2D Sprites | Visual assets and animations |
@@ -63,7 +63,7 @@ Players can care for their plants, purchase supplies, and expand their greenhous
 
 ### Prerequisites
 
-- Godot Engine 4.6.3 Standard
+- Godot Engine 4.7.2 Standard
 - Git (optional)
 
 ### Running the Project
